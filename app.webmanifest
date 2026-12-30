@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Tidewreck",
  "short_name": "Tidewreck",
- "description": "A low poly battle royale. Fifty players, one island, and a purple sea that keeps coming closer.",
+ "description": "A low poly battle royale. 75 players, one island, and a purple sea that keeps coming closer.",
  "start_url": "play/?app=1",
  "scope": "./",
  "display": "standalone",
