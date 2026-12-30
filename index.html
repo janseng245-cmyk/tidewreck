@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tidewreck</title>
+<meta name="claude:search" content="The website for Tidewreck, a low poly battle royale you play in the browser. Shows the purple sea, every gun, the healing plants, two bosses and the scarecrow outfits, has a big Play button, and a place to ask to join the team as a tester, developer, artist or video maker, which happens in the Tidewreck Discord.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fifty players, one island, and a purple sea that keeps coming closer. Play Tidewreck free in your browser.">
+<meta property="og:title" content="Tidewreck"><meta property="og:description" content="Fifty players, one island, and a purple sea that keeps coming closer. Free in your browser."><meta property="og:image" content="img/hero.jpg">
+<style>
+@font-face{font-family:Saira;font-weight:600;src:url(fonts/saira-condensed-latin-600-normal.woff2)}@font-face{font-family:Saira;font-weight:800;src:url(fonts/saira-condensed-latin-800-normal.woff2)}
+:root{color-scheme:dark;--night:#28124f;--ink:#1a0b38;--card:#43238a;--sea:#7a35e0;--sun:#ff8f1f;--sand:#f0dda6;--pale:#f7f2ff;--soft:#dccdff}
+*{box-sizing:border-box;min-width:0;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--night);color:var(--pale);font:600 19px/1.45 Saira,"Arial Narrow",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-style:italic;line-height:1}h2{font-size:clamp(38px,5.4vw,64px);margin-bottom:14px;text-wrap:balance}h3{font-size:27px}
+p{max-width:62ch;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
+.in{width:min(1200px,100% - 40px);margin:0 auto}section{padding:clamp(56px,8vw,104px) 0}
+.go{display:inline-block;background:var(--sun);color:var(--ink);font:italic 800 26px/1 Saira,sans-serif;text-decoration:none;border:0;padding:16px 46px 19px 28px;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%);cursor:pointer;transition:background .12s}.go:hover{background:#ffe066}
+:focus-visible{outline:4px solid #ffe066;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--ink)}nav .in{display:flex;align-items:center;gap:26px;height:62px}nav a{text-decoration:none;font-size:19px;padding:12px 0}nav a:hover{color:#ffe066}nav .logo{font-size:29px;font-style:italic;font-weight:800;text-transform:uppercase;margin-right:auto}nav .go{font-size:20px;padding:10px 30px 12px 18px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}nav .go:hover{color:var(--ink)}
+#top{padding:0;position:relative;height:min(780px,calc(100vh - 62px));min-height:540px;background:#7a35c8 url(img/sea.webp) center 40%/cover;overflow:hidden}
+#top .in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;z-index:2}
+#top h1{font-size:clamp(66px,12.6vw,172px);text-transform:uppercase;letter-spacing:-.02em;line-height:.84;color:#fff;filter:drop-shadow(0 .05em 0 var(--ink))}
+#top p{font-size:clamp(21px,2.4vw,29px);line-height:1.2;max-width:21em;margin:24px 0 26px;background:var(--ink);padding:10px 34px 13px 20px;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+#top .go{font-size:clamp(44px,5vw,66px);padding:14px 74px 20px 34px;clip-path:polygon(0 0,100% 0,calc(100% - 38px) 100%,0 100%)}#top small{font-size:18px;margin-top:14px;background:var(--ink);padding:3px 12px 5px}
+#top img{position:absolute;bottom:-9%;height:88%;width:auto;max-width:none;right:max(4vw,calc(50% - 600px));z-index:1}#top .b{height:52%;right:max(28vw,calc(50% - 250px));bottom:-4%;z-index:0}
+@media(max-width:860px){nav a:not(.logo):not(.go){display:none}#top .in{justify-content:flex-start;padding-top:44px}#top img{height:54%;right:-12px;bottom:-5%}#top .b{display:none}}
+</style>
+<nav><div class="in"><a class="logo" href="#top">Tidewreck</a><a href="#match">How it works</a><a href="#guns">Guns</a><a href="#bosses">Bosses</a><a href="#skins">Outfits</a><a href="#join">Join the team</a><a class="go" data-play href="play/">Play</a></div></nav>
+<section id="top"><img class="b" src="img/s_tw_captain.webp" alt=""><img src="img/s_tako.webp" alt="The scarecrow you play as, in a straw hat and a dark patched coat"><div class="in"><h1>Tidewreck</h1><p>Fifty players, one island, and a purple sea that keeps coming closer.</p><a class="go" data-play href="play/">Play</a><small>Free, in your browser. Nothing to download.</small></div></section>
+
+<style>
+#match{background:var(--sand);color:var(--ink)}#match ol{list-style:none;padding:0;display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:34px}#match li{position:relative;overflow:hidden;min-height:270px;background:var(--ink) center/cover;color:#fff;display:flex;align-items:flex-end}#match li:first-child{grid-row:1/3}#match li:last-child{grid-column:2/4}
+#match li div{background:var(--ink);padding:12px 34px 15px 20px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 100%,0 100%);max-width:94%}#match li p{font-size:18px;line-height:1.3;margin-top:5px}
+@media(max-width:860px){#match ol{grid-template-columns:minmax(0,1fr)}#match li:first-child,#match li:last-child{grid-row:auto;grid-column:auto}}
+</style>
+<section id="match"><div class="in"><h2>Last one standing wins</h2><p>Go in alone, or in teams of two, three or four. You can also switch building off.</p>
+<ol><li style="background-image:url(img/drop.webp)"><div><h3>Drop</h3><p>Everybody starts on a flying whale ship. Jump when you like and pick your spot.</p></div></li>
+<li style="background-image:url(img/bay.webp)"><div><h3>Search</h3><p>Open crates for guns, bombs and healing plants.</p></div></li>
+<li style="background-image:url(img/temple.webp)"><div><h3>Build</h3><p>Walls, floors, ramps and roofs. Cut a window and shoot through it.</p></div></li>
+<li style="background-image:url(img/close.webp)"><div><h3>Stay out of the sea</h3><p>It rises around the island and closes in until one team is left.</p></div></li></ol></div></section>
+
+<style>
+#sea{background:var(--sea);color:#fff}#sea .in{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(26px,5vw,70px);align-items:end}#sea p+p{margin-top:14px}#dm{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;text-align:center}#dm i{display:block;background:#fff}#dm b{display:block;font-size:34px;font-style:italic;font-weight:800;line-height:1.1}#dm span{font-size:16px;display:block;margin-top:5px}#dm div:last-child i{background:var(--sun)}#sea figcaption{margin-top:12px;font-size:17px}
+@media(max-width:860px){#sea .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sea"><div class="in"><div><h2>The sea hurts twice as much every time</h2><p>At first it only takes 1 health at a time. By the end it takes 32.</p><p>Stay in it for a whole minute and you get storm sickness, which takes 10 more at once.</p></div>
+<figure><div id="dm"></div><figcaption>Health you lose each time the sea hits you, in each part of the match</figcaption></figure></div></section>
+
+<style>
+#guns ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 0}#guns li{background:var(--card);padding:20px 18px 15px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%);display:flex;flex-direction:column}#guns li img{height:112px;width:100%;object-fit:contain;margin-bottom:14px}#guns li b{font-size:23px;line-height:1.1;font-weight:800;margin-top:auto}#guns li span{color:var(--soft);font-size:17px;line-height:1.3}
+#guns h3{margin:52px 0 0;font-size:36px}#guns .th{grid-template-columns:repeat(3,1fr);margin-top:20px}#guns .th li,#heal li{flex-direction:row;align-items:center;gap:18px}#guns .th li img{width:96px;height:96px;margin:0;flex:none}
+@media(max-width:1000px){#guns ul{grid-template-columns:repeat(3,1fr)}#guns .th{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){#guns ul{grid-template-columns:repeat(2,1fr)}#guns .th{grid-template-columns:minmax(0,1fr)}#guns li img{height:80px}}
+</style>
+<section id="guns"><div class="in"><h2>Two of every kind of gun</h2><p>They come in grey, green, blue, legendary and mythical. The better the colour, the harder it hits.</p><ul id="gl"></ul><h3>Things you throw</h3>
+<ul class="th"><li><img src="img/g_pop.webp" alt="" loading="lazy"><div><b>Pop Wall</b><br><span>A bubble pops up around you for 10 seconds. Bullets bounce off it, back at whoever fired them.</span></div></li><li><img src="img/g_robo.webp" alt="" loading="lazy"><div><b>Robo Shuffle</b><br><span>Makes somebody dance like a robot for 5 seconds. They can only walk until they get hurt.</span></div></li><li><img src="img/g_bomb.webp" alt="" loading="lazy"><div><b>Bomb</b><br><span>Throw it, step back, and it goes off.</span></div></li></ul></div></section>
+
+<style>
+#heal{background:#2f8a2c;color:#fff}#heal ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}#heal li{display:flex;flex-direction:column;align-items:flex-start;gap:4px}#heal img{height:170px;width:100%;object-fit:contain;object-position:0 50%;margin-bottom:12px}#heal b{font-size:26px;font-weight:800;line-height:1}#heal em{font-size:46px;line-height:1;font-weight:800;color:#ffe066}
+@media(max-width:760px){#heal ul{grid-template-columns:repeat(2,1fr);gap:30px 14px}#heal img{height:120px}}
+</style>
+<section id="heal"><div class="in"><h2>Every heal is a plant</h2><p>You have 100 health. On top of that is a green bar of 50 that plants can't fill. It comes back by itself when nobody has hurt you for 5.5 seconds.</p><ul id="hl"></ul></div></section>
+
+<style>
+#bosses{padding:0;display:grid;grid-template-columns:1fr 1fr}#bosses article{position:relative;min-height:600px;overflow:hidden;background:center/cover;display:flex;align-items:flex-end}#bosses article>img{position:absolute;height:84%;right:4%;bottom:-6%;max-width:none}#bosses article>div{position:relative;background:var(--ink);padding:22px 44px 28px max(20px,calc((100vw - 1200px)/2));width:min(100%,560px);clip-path:polygon(0 0,calc(100% - 30px) 0,100% 100%,0 100%)}#bosses h2{font-size:clamp(34px,4vw,50px);margin-bottom:8px}#bosses article+article>div{padding-left:30px}#bosses .it{display:block;height:52px;margin:14px 0 6px}
+@media(max-width:860px){#bosses{grid-template-columns:minmax(0,1fr)}#bosses article{min-height:560px}#bosses article>div,#bosses article+article>div{padding:18px 40px 22px 20px}#bosses article>img{height:78%;bottom:20%}}
+</style>
+<section id="bosses"><article style="background-image:url(img/bay.webp)"><img src="img/s_tw_king.webp" alt="The Drowned King, a green figure with a crown" loading="lazy"><div><h2>The Drowned King</h2><p>He sleeps at Shipwreck Bay. Beat him and you get the Tide Spear. Throw it, and it pulls you to where it lands.</p><img class="it" src="img/g_spear.webp" alt="The Tide Spear" loading="lazy"></div></article>
+<article style="background-image:url(img/cove.webp)"><img src="img/s_tw_captain.webp" alt="The Wreck Captain, in a red coat and a pirate hat" loading="lazy"><div><h2>The Wreck Captain</h2><p>He guards Captain's Cove. Beat him and you get the Cannon Hand, a cannon you carry that knocks people back.</p><img class="it" src="img/g_cannon.webp" alt="The Cannon Hand" loading="lazy"></div></article></section>
+
+<style>
+#skins{background:var(--sand);color:var(--ink)}#skins ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:34px}#skins li{background:var(--card);color:#fff;text-align:center;padding:14px 8px 13px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%);display:flex;flex-direction:column}#skins li.b{background:#981863}#skins img{height:210px;width:100%;object-fit:contain;margin-bottom:10px}#skins b{font-size:21px;line-height:1.05;font-weight:800}#skins span{color:#ffe066;font-size:19px;margin-top:auto;padding-top:3px}
+@media(max-width:1000px){#skins ul{grid-template-columns:repeat(4,1fr)}}@media(max-width:560px){#skins ul{grid-template-columns:repeat(2,1fr)}#skins img{height:160px}}
+</style>
+<section id="skins"><div class="in"><h2>You can't buy outfits with real money</h2><p>You pay with Tide Coins, and you only get those by playing. There are three quests a day and each one pays 100.</p><ul id="sl"></ul></div></section>
+
+<style>
+#join{background:var(--night)}#join .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:start}#join form{display:grid;gap:20px}fieldset{border:0;padding:0}legend,label.f{font-size:21px;font-weight:800;padding:0;display:block}legend{margin-bottom:9px}
+#rl{display:grid;grid-template-columns:1fr 1fr;gap:9px}#rl label{cursor:pointer;position:relative}#rl input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}#rl span{display:block;height:100%;background:var(--card);padding:13px 26px 15px 17px;font-size:17px;line-height:1.25;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}#rl b{display:block;font-size:24px;font-style:italic;font-weight:800}#rl label:hover span{background:#5733a6}#rl input:checked+span{background:var(--sun);color:var(--ink)}#rl input:focus-visible+span{box-shadow:inset 0 0 0 4px #ffe066}
+.f input,.f textarea{display:block;width:100%;margin-top:7px;font:600 19px/1.35 Saira,sans-serif;color:var(--ink);background:var(--pale);border:0;border-radius:0;padding:12px 14px}.f textarea{min-height:120px;resize:vertical}.f small,#join .n{font-size:16px;font-weight:600;color:var(--soft)}.ck{display:flex;gap:12px;align-items:flex-start;font-size:18px;cursor:pointer}.ck input{width:26px;height:26px;flex:none;accent-color:var(--sun)}#dn{background:var(--card);padding:28px 30px 30px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%);outline:0}#dn h3{font-size:38px;margin-bottom:8px}#tx{background:var(--pale);color:var(--ink);padding:16px 18px;margin:18px 0 22px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}.bt{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.tx{background:none;border:0;color:#fff;font:600 19px Saira,sans-serif;text-decoration:underline;text-underline-offset:4px;padding:12px 0;cursor:pointer}.tx:hover{color:#ffe066}[hidden]{display:none!important}#join form .go{justify-self:start}#join ul{padding-left:20px;margin-top:16px;max-width:44ch}#join li{margin:6px 0}
+@media(max-width:860px){#join .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:440px){#rl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="join"><div class="in"><div><h2>Help make Tidewreck</h2><p>Pick what you want to be and say a bit about yourself. Then you go to the Tidewreck Discord and post it there.</p><ul><li>You don't have to be a pro.</li><li>It is for fun, so it isn't a paid job.</li><li>The owner picks who joins and answers you on Discord.</li></ul></div>
+<div><form id="jf"><fieldset><legend>I want to be a</legend><div id="rl"><label><input type="radio" name="role" value="Tester" id="r1" required><span><b>Tester</b>Play new versions first and find bugs</span></label><label><input type="radio" name="role" value="Developer" id="r2"><span><b>Developer</b>Help write the code</span></label><label><input type="radio" name="role" value="Artist" id="r3"><span><b>Artist</b>Make outfits, guns and places</span></label><label><input type="radio" name="role" value="Video maker" id="r4"><span><b>Video maker</b>Make clips and trailers</span></label></div></fieldset>
+<label class="f" for="nick">Your nickname<input id="nick" name="nickname" maxlength="24" required autocomplete="off"><small>Please don't use your real name.</small></label>
+<label class="f" for="why">What can you do, or what do you want to try?<textarea id="why" name="about" maxlength="600" required></textarea></label>
+<label class="ck" for="ok"><input type="checkbox" id="ok" name="parent-ok" value="yes" required><span>I'm 18 or older, or my parent says I can use Discord for this.</span></label>
+<button class="go" id="sb">Join on Discord</button><p class="n">Never share passwords, your address or your phone number. Discord is for people who are 13 or older.</p></form>
+<div id="dn" hidden tabindex="-1"><h3>One more step</h3><p id="ms"></p><blockquote id="tx"></blockquote><div class="bt"><a class="go" id="dl" href="https://discord.gg/urND7m8B" target="_blank" rel="noopener">Open Discord</a><button class="tx" id="cp" type="button">Copy the message again</button><button class="tx" id="bk" type="button">Change something</button></div></div></div></div></section>
+
+<style>
+footer{background:var(--sun);color:var(--ink);padding:44px 0}footer .in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}footer h2{margin:0}footer .go{background:var(--ink);color:#fff;font-size:34px}footer .go:hover{color:var(--ink)}footer .dc{font-size:22px;font-weight:800;padding:12px 0;text-underline-offset:4px}
+</style>
+<footer><div class="in"><h2>The sea is already moving</h2><div class="bt"><a class="dc" href="https://discord.gg/urND7m8B" target="_blank" rel="noopener">Tidewreck on Discord</a><a class="go" data-play href="play/">Play Tidewreck</a></div></div></footer>
+
+<script>{
+const $=q=>document.querySelector(q),GUNS=[['gale','Assault Rifle',30],['tide','Burst Rifle',24],['wasp','Uzi',35],['ripple','Hotcake',50],['tusk','Double Barrel Shotgun',2],['thunder','Auto Shotgun',8],['longwing','Sniper',3],['kestrel','Auto Sniper',8],['hammer','Rocket Launcher',1],['gm','Guided Missile',0],['sidekick','Pistol',16],['rev','Revolver',6]];
+$('#gl').innerHTML=GUNS.map(([k,n,m])=>`<li><img src="img/g_${k}.webp" alt="" loading="lazy"><b>${n}</b><span>${m?m+(m>1?' shots':' shot')+' before you reload':'You steer it while it flies'}</span></li>`).join('');
+$('#hl').innerHTML=[['wrap','Healing Leaf',10,1.5],['moon','Mint Sprig',25,2.3],['kit','Aloe Bundle',50,4],['honey','Cactus Fruit',75,4.5]].map(([k,n,h,t])=>`<li><img src="img/g_${k}.webp" alt="" loading="lazy"><em>+${h}</em><b>${n}</b><span>${t} seconds to use</span></li>`).join('');
+$('#sl').innerHTML=[['tako','Scarecrow',0],['tw_storm','Storm Scarecrow',800],['tw_coral','Coral Scarecrow',800],['tw_frost','Frost Scarecrow',1000],['tw_night','Night Harvest',1200],['tw_king','Drowned King',2200],['tw_captain','Wreck Captain',2200]].map(([k,n,p])=>`<li${p>2000?' class="b"':''}><img src="img/s_${k}.webp" alt="" loading="lazy"><b>${n}</b><span>${p>2000?'Both bosses, '+p.toLocaleString('en-US'):p?p.toLocaleString('en-US'):'Yours from the start'}</span></li>`).join('');
+$('#dm').innerHTML=[1,2,4,8,16,32].map((v,i)=>`<div><b>${v}</b><i style="height:${v*8}px"></i><span>${i+1}</span></div>`).join('');
+const preview=/claude/.test(location.hostname);if(preview)document.querySelectorAll('[data-play]').forEach(a=>a.href='https://claude.ai/artifact/8mnKg29AuNYkUELvWvrSTc');
+const copy=()=>{const t=$('#tx').textContent,ok=()=>$('#ms').textContent='Your message is copied. Paste it in the join the team channel on Discord.',no=()=>$('#ms').textContent='Copy this message and paste it in the join the team channel on Discord.';try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}};
+$('#jf').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);$('#tx').textContent=`Hi! I want to join the Tidewreck team.\nI want to be: ${d.get('role')}\nNickname: ${d.get('nickname').trim()}\nAbout me: ${d.get('about').trim()}`;copy();$('#jf').hidden=true;$('#dn').hidden=false;$('#dn').focus();$('#dn').scrollIntoView({block:'center'});if(!preview)window.open($('#dl').href,'_blank','noopener')});
+$('#cp').onclick=copy;$('#bk').onclick=()=>{$('#dn').hidden=true;$('#jf').hidden=false};
+}</script></body></html>
